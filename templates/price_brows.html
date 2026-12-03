@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+
+{% block title %}Брови и ламинирование — Салон красоты ELIT{% endblock %}
+
+{% block content %}
+
+<section class="page-header">
+    <div class="container">
+        <h1 class="page-title" data-key="service_brows">Оформление и ламинирование бровей</h1>
+        <a href="/prices" class="back-link" data-key="back_to_prices">← Назад к прайсу</a>
+    </div>
+</section>
+
+<section class="price-photo container">
+    <img src="{{ url_for('static', filename='img/prices/price_brows.jpg') }}" alt="Прайс-лист Елизаветы (бровист)" style="max-width: 100%; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+    <br><br>
+    <a href="https://n613465.alteg.io/" target="_blank" class="btn-book btn-large" data-key="btn_book_online">Записаться онлайн</a>
+</section>
+
+{% endblock %}

@@ -1353,3 +1353,117 @@ h1 { font-weight: 800; }
     .counter-suffix { font-size: 22px; }
     .counter-label { font-size: 12px; }
 }
+/* ============================================
+   Кнопка "Игра" в меню — ELIT
+   ============================================ */
+.nav a.nav-game {
+    background: linear-gradient(135deg, #ff69b4 0%, #8a2be2 100%);
+    color: #ffffff !important;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 10px rgba(255, 105, 180, 0.4);
+    margin-left: 8px;
+}
+
+.nav a.nav-game:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(255, 105, 180, 0.6);
+    color: #ffffff !important;
+}
+/* ============================================
+   ОПИСАНИЕ ИГРЫ — страница ELIT
+   ============================================ */
+.game-page {
+  max-width: 720px;
+  margin: 40px auto 60px;
+  padding: 30px 35px;
+  background: rgba(255, 105, 180, 0.06);
+  border-radius: 20px;
+  border: 2px solid #ff69b4;
+  box-shadow: 0 0 30px rgba(255, 105, 180, 0.2);
+  color: #f0e6f6;
+  font-family: 'Alegreya Sans SC', Tahoma, Arial, sans-serif;
+  text-align: left;
+  line-height: 1.7;
+}
+
+.game-page h1 {
+  color: #ff69b4;
+  font-size: 28px;
+  text-align: center;
+  margin-bottom: 20px;
+  text-shadow: 0 0 15px rgba(255, 105, 180, 0.6);
+}
+
+.game-page h2 {
+  color: #ff69b4;
+  font-size: 22px;
+  margin: 25px 0 12px;
+  border-bottom: 1px solid rgba(255, 105, 180, 0.3);
+  padding-bottom: 6px;
+}
+
+.game-page p {
+  font-size: 16px;
+  color: #e0d0e8;
+  margin: 10px 0;
+}
+
+.game-page ul, .game-page ol {
+  padding-left: 25px;
+  margin: 10px 0;
+  font-size: 16px;
+  color: #e0d0e8;
+}
+
+.game-page li {
+  margin: 6px 0;
+}
+
+.game-page b {
+  color: #ff69b4;
+}
+
+.game-page table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 15px 0;
+  font-size: 15px;
+}
+
+.game-page table th {
+  background: linear-gradient(135deg, #ff69b4 0%, #8a2be2 100%);
+  color: #fff;
+  padding: 10px 12px;
+  text-align: left;
+  font-weight: bold;
+}
+
+.game-page table td {
+  padding: 8px 12px;
+  border-bottom: 1px solid rgba(255, 105, 180, 0.2);
+  color: #e0d0e8;
+}
+
+.game-page table tr:hover td {
+  background: rgba(255, 105, 180, 0.08);
+}
+
+/* Мобильная версия */
+@media only screen and (max-width: 768px) {
+  .game-page {
+    margin: 20px 15px 40px;
+    padding: 20px;
+  }
+  .game-page h1 {
+    font-size: 22px;
+  }
+  .game-page h2 {
+    font-size: 18px;
+  }
+  .game-page table {
+    font-size: 13px;
+  }
+}

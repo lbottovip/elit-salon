@@ -46,5 +46,9 @@ def promo():
 def contacts():
     return render_template('contacts.html')
 
+@app.route('/price_brows')
+def price_brows():
+    return render_template('price_brows.html')
+
 if __name__ == '__main__':
     app.run(debug=True)
